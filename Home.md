@@ -15,6 +15,6 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
-| HO Keo | Project Manager | Planning, Wiki, and Issues |
-| KVAV Mesa and REM Sonich | Lead Developer | Bot Logic and API Integration |
+| HO Keo  and REM Sonich| Project Manager | Planning, Wiki, and Issues |
+| KVAV Mesa | Lead Developer | Bot Logic and API Integration |
 | NIEM Sreynit and SEV Hiel | QA / Tester | Bug Hunting and User Feedback |
