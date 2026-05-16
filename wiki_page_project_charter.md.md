@@ -2,49 +2,51 @@
 Project Title: E-Menu Bot for Small Restaurant Business
 
 ## 1. Problem Statement
-ភោជនីយដ្ឋានខ្នាតតូច (SME) ជាច្រើននៅកម្ពុជា នៅតែទទួលការកម្មង់អាហារតាមទូរស័ព្ទ ឬសារផ្ទាល់ ដែលបណ្តាលឱ្យមានបញ្ហាដូចជា៖
+kamm ng ahar tam toursapt  ryy sar phtal  del b nta l aoy mean banhhea dauchchea :
+Many small and medium-sized restaurants (SMEs) in Cambodia still accept food orders via phone or direct message, which causes problems such as:
 
--ភ្ញៀវមិនអាចមើលម៉ឺនុយបានងាយស្រួល
--បុគ្គលិកចំណាយពេលច្រើនក្នុងការឆ្លើយសំណួរដដែលៗ
--ការកម្មង់អាចមានកំហុស
--ពិបាកគ្រប់គ្រងព័ត៌មានអតិថិជន និងការកម្មង់
+-Guests can't easily view the menu.
+-Staff spends a lot of time answering the same questions.
+-Order may be in error
+-Difficulty managing customer information and orders
 
-ការប្រើ Telegram Bot គឺសមស្របជាង Website ឬ Mobile App ព្រោះ៖
+Using a Telegram Bot is more suitable than a Website or Mobile App because:
 
--អតិថិជនភាគច្រើនប្រើ Telegram រួចហើយ
--មិនចាំបាច់ដំឡើងកម្មវិធីថ្មី
--ចំណាយថវិកាតិច
--អាចដំណើរការបានលឿន និងងាយស្រួលប្រើ
+-Most customers already use Telegram
+-No need to install new software.
+-Low budget
+-Fast and easy to use
 
 ## 2. Project Objectives (SMART)
 * Specific
 
-Bot នឹងអនុញ្ញាតឱ្យអតិថិជន៖
+The bot will allow customers to:
 
-មើលម៉ឺនុយអាហារ
-បញ្ជាទិញ
-អាចមើលប្រតិបត្តិកាត
-ផ្ញើការជូនដំណឹងបង់ប្រាក់
-checkoutរងចាំសារឆ្លើយតប
+-View food menu
+-Order
+-View card transactions
+-Send payment notification
+-Checkout Waiting for response message
 
 * Measurable
 
-ប្រព័ន្ធនឹងត្រូវបានចាត់ទុកថាជោគជ័យ ប្រសិនបើ៖
+The system will be considered successful if:
 
-អាចគ្រប់គ្រងអ្នកប្រើប្រាស់ 10 នាក់ក្នុងពេលតែមួយ
-ការបញ្ជាទិញត្រូវបានរក្សាទុក 100%
-ពេលឆ្លើយតបមិនលើស 3 វិនាទី
+-Can manage 10 users at the same time
+-Orders are saved 100%
+-Response time is no more than 3 seconds
+
 * Achievable
 
-ក្រុមអាចអភិវឌ្ឍប្រព័ន្ធនេះបានក្នុងរយៈពេល 7 សប្តាហ៍ដែលនៅសល់ ដោយប្រើ Telegram Bot API និង Database សាមញ្ញ។
+The team was able to develop the system in the remaining 7 weeks using the Telegram Bot API and a simple Database.
 
 * Relevant
 
-គម្រោងនេះជួយដោះស្រាយបញ្ហាកម្មង់អាហាររបស់ SME ដោយកាត់បន្ថយការងារដោយដៃ និងបង្កើនប្រសិទ្ធភាពសេវាកម្ម។
+This project helps solve the food ordering problems of SMEs by reducing manual work and increasing service efficiency.
 
 * Time-bound
 
-គម្រោងនឹងបញ្ចប់ និងតេស្តរួចរាល់នៅចុង Week 12។
+The project will be completed and tested by the end of Week 12.
 
 ## 3. Scope Boundaries
 ### In-Scope (Features we WILL build)
