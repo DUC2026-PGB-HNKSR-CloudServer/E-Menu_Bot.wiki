@@ -4,13 +4,13 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 ## 🚀 Quick Links
 * Live Bot: [t.me/@TBM003_bot](https://https://t.me/TBM003_bot)
-* Project Board: [Link to GitHub Project]
-* Team Organization: [Link to GitHub Org]
+* Project Board: [Link to GitHub Project: https://github.com/DUC2026-PGB-HNKSR-CloudServer/emenu-bot.git]
+* Team Organization: [Link to GitHub Org: https://github.com/DUC2026-PGB-HNKSR-CloudServer/E-Menu_Bot.git]
 
 ## 📋 Project Summary
 * Selected Scenario: [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
 * Mission: To solve [Main Problem] for [Target SME] using automated Telegram workflows.
-* Tech Stack: [Language] + [Database] + [Hosting Provider]
+* Tech Stack: [Language: Python] + [Database: Supabase] + [Hosting Pythonanywhere]
 
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
